@@ -1,0 +1,9 @@
+{
+  "closed": 3,
+  "open": 1,
+  "late_ids": [
+    "T2"
+  ],
+  "median_minutes": 75.0,
+  "on_time_percent": 66.7
+}
